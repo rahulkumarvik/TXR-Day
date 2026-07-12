@@ -1,0 +1,26 @@
+//1. Create student record program using structure
+#include<stdio.h>
+struct student{
+char name[20];
+int rollnumber;
+int mark1;
+int mark2;
+int mark3;
+int total;
+};
+int main(){
+int n,total=0;
+printf("enter the number of students to be printed");
+
+scanf("%d",&n);
+printf("\n");
+struct student student[1];
+
+//printf("Name \t ROllnumber\t \t Mark1\t \tMark 2\t \tMark 3\t \t Total");
+for(int i=0;i<n;i++){
+student[i].total=student[i].mark1+student[i].mark2+student[i].mark3;
+printf("\n%s\t %d\t\t%d\t\t %d\t\t%d\t\t %d\n",student[i].name,student[i].rollnumber,student[i].mark1,student[i].mark2,student[i].mark3,student[i].total);
+}
+
+return 0;
+}
